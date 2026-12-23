@@ -66,7 +66,7 @@ export function MarkdownLite({ text, className }: { text: string; className?: st
           const header = splitRow(lines[0]);
           const body = lines.slice(2).filter((line) => line.trim().startsWith("|"));
           return (
-            <div key={`table-${blockIndex}`} className="overflow-x-auto rounded-lg border border-line">
+            <div key={`table-${blockIndex}`} className="overflow-x-auto rounded-lg border border-line" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
               <table className="w-full border-collapse text-[10.5px]">
                 <thead className="bg-canvas/70">
                   <tr>

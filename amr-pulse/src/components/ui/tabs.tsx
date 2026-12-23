@@ -43,7 +43,8 @@ export function Tabs({
             type="button"
             role="tab"
             aria-selected={active === tab.id}
-            aria-controls={`panel-${tab.id}`}
+            id={`tab-${tab.id}`}
+            aria-controls={tab.id}
             onClick={() => select(tab.id)}
             className={cn(
               "inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-[11.5px] transition-colors",
@@ -61,7 +62,7 @@ export function Tabs({
         const tab = tabs[index];
         if (!tab) return null;
         return (
-          <div key={tab.id} id={tab.id} role="tabpanel" aria-labelledby={tab.id} hidden={active !== tab.id} className="mt-3 space-y-3 print:block">
+          <div key={tab.id} id={tab.id} role="tabpanel" aria-labelledby={`tab-${tab.id}`} hidden={active !== tab.id} className="mt-3 space-y-3 print:block">
             {panel}
           </div>
         );

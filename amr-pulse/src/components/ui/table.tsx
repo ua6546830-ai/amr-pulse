@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 
 export function Table({ className, ...props }: React.TableHTMLAttributes<HTMLTableElement>) {
   return (
-    <div className="w-full overflow-x-auto">
+    <div className="w-full overflow-x-auto" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
       <table className={cn("w-full border-collapse text-left text-[12.5px]", className)} {...props} />
     </div>
   );

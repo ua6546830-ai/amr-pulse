@@ -510,7 +510,7 @@ export default async function LandingPage() {
               { k: "Exclusions", v: `${excludedPairs} recorded pairs`, mono: false },
             ].map((row) => (
               <div key={row.k} className="rounded-xl border border-white/10 bg-white/[0.04] px-3.5 py-3">
-                <dt className="text-[9.5px] font-semibold uppercase tracking-[0.12em] text-slate-400">{row.k}</dt>
+                <dt className="text-[9.5px] font-semibold uppercase tracking-[0.12em] text-slate-600">{row.k}</dt>
                 <dd className={`mt-1 truncate text-[11.5px] text-white ${row.mono ? "font-mono" : ""}`} title={row.v}>{row.v}</dd>
               </div>
             ))}

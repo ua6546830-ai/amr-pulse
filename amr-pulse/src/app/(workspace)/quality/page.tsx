@@ -96,7 +96,7 @@ export default async function QualityPage() {
           </div>
           <div className="mt-3">
             <p className="mb-1.5 text-[11px] font-medium text-ink">Unmatched AST rows</p>
-            <div className="overflow-x-auto rounded-lg border border-line">
+            <div className="overflow-x-auto rounded-lg border border-line" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
               <table className="w-full text-left text-[11px]">
                 <thead className="border-b border-line bg-canvas/60 text-[9.5px] uppercase tracking-wide text-muted">
                   <tr>

@@ -103,7 +103,7 @@ export default async function AiWorkspacePage() {
                     <agent.icon className="h-3.5 w-3.5 text-brand-600" /> Agent · {agent.name}
                   </p>
                   <p className="mt-1 text-[11px] leading-relaxed text-muted">{agent.purpose}</p>
-                  <p className="mt-2 font-mono text-[9.5px] leading-relaxed text-slate-500">{agent.tools.join(" · ")}</p>
+                  <p className="mt-2 font-mono text-[9.5px] leading-relaxed text-slate-600">{agent.tools.join(" · ")}</p>
                 </div>
               ))}
             </div>
@@ -188,7 +188,7 @@ export default async function AiWorkspacePage() {
                   </div>
                 ))
               )}
-              <p className="pt-1 text-[10px] leading-relaxed text-slate-500">In-memory audit for this server instance; the Supabase schema persists runs and tool events when a workspace database is configured.</p>
+              <p className="pt-1 text-[10px] leading-relaxed text-slate-600">In-memory audit for this server instance; the Supabase schema persists runs and tool events when a workspace database is configured.</p>
             </CardContent>
           </Card>
 

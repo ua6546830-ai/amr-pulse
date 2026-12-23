@@ -74,13 +74,15 @@ export default async function SettingsPage() {
             <Badge variant="green">Mode A · public demo</Badge>
           </CardHeader>
           <CardContent className="space-y-3 text-[12px] leading-relaxed text-ink/80">
-            <KeyValue label="Active dataset" value={`${demo.manifest.datasetName} (${demo.manifest.label})`} />
-            <KeyValue label="Dataset seed" value={demo.manifest.seed} mono />
-            <KeyValue label="Analysis engine" value={demo.primary.meta.analysisVersion} mono />
-            <KeyValue label="Evidence map" value={demo.primary.meta.mappingVersion} mono />
-            <KeyValue label="Files" value={`${demo.manifest.files.length} bundled demo files`} />
-            <KeyValue label="Accounts" value="Not required; demo is public and read-only." />
-            <KeyValue label="Persistence" value="Browser-local drafts only. No server-side writes." />
+            <dl>
+              <KeyValue label="Active dataset" value={`${demo.manifest.datasetName} (${demo.manifest.label})`} />
+              <KeyValue label="Dataset seed" value={demo.manifest.seed} mono />
+              <KeyValue label="Analysis engine" value={demo.primary.meta.analysisVersion} mono />
+              <KeyValue label="Evidence map" value={demo.primary.meta.mappingVersion} mono />
+              <KeyValue label="Files" value={`${demo.manifest.files.length} bundled demo files`} />
+              <KeyValue label="Accounts" value="Not required; demo is public and read-only." />
+              <KeyValue label="Persistence" value="Browser-local drafts only. No server-side writes." />
+            </dl>
             <p className="rounded-lg border border-line bg-canvas/60 p-2.5 text-[11px] text-muted">
               Mode B (research workspace) enables authenticated projects, dataset persistence and saved analyses. Its schema and RLS policies are versioned SQL migrations; the demo path never depends on them.
             </p>
@@ -103,11 +105,13 @@ export default async function SettingsPage() {
             <Badge variant={ai.configured ? "blue" : "amber"}>{ai.configured ? "Configured" : "Deterministic fallback"}</Badge>
           </CardHeader>
           <CardContent className="space-y-3 text-[12px] text-ink/80">
-            <KeyValue label="Provider" value={ai.provider === "none" ? "none" : ai.provider} mono />
-            <KeyValue label="Model" value={ai.model || "not set"} mono />
-            <KeyValue label="Endpoint host" value={host} mono />
-            <KeyValue label="API key" value={ai.apiKey ? "present (value never displayed)" : "not set"} />
-            <KeyValue label="Rate limit" value={`${ai.maxRequestsPerHour} requests/hour`} mono />
+            <dl>
+              <KeyValue label="Provider" value={ai.provider === "none" ? "none" : ai.provider} mono />
+              <KeyValue label="Model" value={ai.model || "not set"} mono />
+              <KeyValue label="Endpoint host" value={host} mono />
+              <KeyValue label="API key" value={ai.apiKey ? "present (value never displayed)" : "not set"} />
+              <KeyValue label="Rate limit" value={`${ai.maxRequestsPerHour} requests/hour`} mono />
+            </dl>
             {!ai.configured ? <Alert variant="warning" title="No provider configured">{ai.reason ?? "Set the AI variables to enable model-written summaries."} Deterministic tool-derived answers remain available.</Alert> : null}
             <p className="flex items-start gap-2 rounded-lg border border-line bg-canvas/60 p-2.5 text-[11px] text-muted">
               <KeyRound className="mt-0.5 h-3.5 w-3.5 shrink-0" />
@@ -219,10 +223,10 @@ export default async function SettingsPage() {
           <CardContent className="space-y-2 text-[12px] text-ink/80">
             <p>The manifest captures software versions, dataset identity, analysis counts and the exact evidence mapping used.</p>
             <ul className="ml-4 list-disc space-y-1 text-muted">
-              <li><Link href="/api/manifest" className="text-brand-700 hover:underline">/api/manifest</Link> — JSON manifest</li>
-              <li><Link href="/methods" className="text-brand-700 hover:underline">Methods &amp; reproducibility</Link> — pipeline, statistics and references</li>
-              <li><Link href="/api/analysis/export?resource=pairs" className="text-brand-700 hover:underline">Pairs CSV</Link> — every analysed pair with classification</li>
-              <li><Link href="/api/quality/issues" className="text-brand-700 hover:underline">Validation issues CSV</Link> — code-level audit trail</li>
+              <li><Link href="/api/manifest" className="text-brand-700 underline underline-offset-2">/api/manifest</Link> — JSON manifest</li>
+              <li><Link href="/methods" className="text-brand-700 underline underline-offset-2">Methods &amp; reproducibility</Link> — pipeline, statistics and references</li>
+              <li><Link href="/api/analysis/export?resource=pairs" className="text-brand-700 underline underline-offset-2">Pairs CSV</Link> — every analysed pair with classification</li>
+              <li><Link href="/api/quality/issues" className="text-brand-700 underline underline-offset-2">Validation issues CSV</Link> — code-level audit trail</li>
             </ul>
             <p className="text-[11px] text-muted">Demo generation: <span className="font-mono">{demo.manifest.generatorScript}</span> (seed {demo.manifest.seed}).</p>
           </CardContent>

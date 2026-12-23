@@ -68,7 +68,7 @@ export function MatchReview({ suggestions }: { suggestions: MatchSuggestion[] })
               <div className="min-w-0 flex-1">
                 <p className="text-[11.5px] text-ink">
                   Submitted <span className="font-mono">{suggestion.unmatchedIdentifier || "(blank)"}</span>
-                  <Link2 className="mx-1.5 inline h-3 w-3 text-slate-400" />
+                  <Link2 className="mx-1.5 inline h-3 w-3 text-slate-600" />
                   suggested <span className="font-mono">{suggestion.suggestedIsolateId}</span>
                   <Badge variant={suggestion.confidence === "medium" ? "amber" : "neutral"} className="ml-1.5">{suggestion.confidence}</Badge>
                 </p>

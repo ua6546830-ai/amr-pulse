@@ -460,7 +460,7 @@ export function ImportWizard() {
   return (
     <div className="space-y-4">
       <div className="rounded-2xl border border-line bg-white p-3 shadow-card">
-        <ol className="flex items-stretch gap-1 overflow-x-auto">
+        <ol className="flex items-stretch gap-1 overflow-x-auto" tabIndex={0} aria-label="Import steps">
           {steps.map((step, index) => {
             const done = index < stepIndex || (index === stepIndex && phase === "results");
             const active = index === stepIndex && phase !== "results";
@@ -780,7 +780,7 @@ export function ImportWizard() {
               Inspect individual validation records
               <span className="ml-2 text-[10.5px] font-normal text-faint">first 12 of {prepared.validation.issues.length}</span>
             </summary>
-            <div className="mt-3 overflow-x-auto">
+            <div className="mt-3 overflow-x-auto" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
               <table className="w-full text-left text-[10.5px]">
                 <thead className="text-[9px] uppercase tracking-[0.08em] text-muted">
                   <tr>
@@ -934,7 +934,7 @@ export function ImportWizard() {
 
           <div className="rounded-xl border border-line bg-white p-4 shadow-card">
             <p className="text-[12.5px] font-semibold text-ink">Excluded records</p>
-            <div className="mt-2 overflow-x-auto">
+            <div className="mt-2 overflow-x-auto" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
               <table className="w-full text-left text-[10.5px]">
                 <thead className="text-[9px] uppercase tracking-wide text-muted">
                   <tr><th className="py-1 pr-3 font-medium">Reason</th><th className="py-1 pr-3 font-medium">Records</th><th className="py-1 font-medium">Explanation</th></tr>

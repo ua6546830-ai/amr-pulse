@@ -317,7 +317,7 @@ export default async function IsolateDetailPage({ params }: { params: Promise<{ 
               ))}
             </TBody>
           </Table>
-          <p className="border-t border-line px-4 py-2 text-[10px] text-slate-400">
+          <p className="border-t border-line px-4 py-2 text-[10px] text-slate-600">
             Only verified established/strong rows can produce a positive determinant call. The full map is available under Research Datasets.
           </p>
         </section>

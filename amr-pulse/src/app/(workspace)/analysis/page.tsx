@@ -104,10 +104,10 @@ export default async function AnalysisPage({
       />
 
       <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 rounded-lg border border-line bg-white px-3.5 py-2.5 text-[11px] text-muted shadow-card">
-        <span><span className="text-slate-400">Organism</span> <span className="font-medium text-ink">{selectedOrganism || "All"}</span></span>
-        <span><span className="text-slate-400">Antibiotic</span> <span className="font-medium capitalize text-ink">{selectedAntibiotic || "All mapped"}</span></span>
-        <span><span className="text-slate-400">Panel required</span> <span className="font-medium text-ink">Yes</span></span>
-        <span><span className="text-slate-400">Eligible pairs</span> <span className="font-medium text-ink">{summary.eligiblePairs}</span></span>
+        <span><span className="text-slate-600">Organism</span> <span className="font-medium text-ink">{selectedOrganism || "All"}</span></span>
+        <span><span className="text-slate-600">Antibiotic</span> <span className="font-medium capitalize text-ink">{selectedAntibiotic || "All mapped"}</span></span>
+        <span><span className="text-slate-600">Panel required</span> <span className="font-medium text-ink">Yes</span></span>
+        <span><span className="text-slate-600">Eligible pairs</span> <span className="font-medium text-ink">{summary.eligiblePairs}</span></span>
         <span className="ml-auto font-mono text-[10px]">run {analysis.meta.analysisVersion} · {new Date(analysis.meta.generatedAt).toISOString()}</span>
       </div>
 
@@ -382,7 +382,7 @@ export default async function AnalysisPage({
               </TBody>
             </Table>
           )}
-          <p className="border-t border-line px-4 py-2 text-[10px] text-slate-400">
+          <p className="border-t border-line px-4 py-2 text-[10px] text-slate-600">
             Example identifiers are included in the CSV export. Exclusion is a transparency mechanism, not a judgment on laboratory quality.
           </p>
         </section>

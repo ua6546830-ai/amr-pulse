@@ -54,7 +54,7 @@ export function DataTable<TData>({
     <div className="rounded-xl border border-line bg-white shadow-card">
       <div className="flex flex-col gap-2 border-b border-line p-3 sm:flex-row sm:items-center sm:justify-between">
         <div className="relative w-full sm:max-w-xs">
-          <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-400" />
+          <Search className="pointer-events-none absolute left-2.5 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-slate-600" />
           <Input
             aria-label="Search table"
             value={globalFilter}
@@ -68,7 +68,7 @@ export function DataTable<TData>({
           <span className="font-mono tabular-nums">{table.getFilteredRowModel().rows.length} rows</span>
         </div>
       </div>
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Table, scrolls sideways">
         <table className="w-full text-left text-[12.5px]">
           <thead className="border-b border-line bg-canvas/60">
             {table.getHeaderGroups().map((hg) => (

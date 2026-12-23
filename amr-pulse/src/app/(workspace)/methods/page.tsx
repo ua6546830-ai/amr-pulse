@@ -237,11 +237,11 @@ export default async function MethodsPage() {
         <SectionHeader title="Reproduce this result" description="Deterministic inputs, versions and commands." />
         <div className="mt-3 grid grid-cols-1 gap-2 lg:grid-cols-2">
           <div className="rounded-lg bg-ink p-3 font-mono text-[10.5px] leading-relaxed text-slate-200">
-            <p className="text-slate-400"># regenerate the synthetic demo (fixed seed)</p>
+            <p className="text-slate-600"># regenerate the synthetic demo (fixed seed)</p>
             <p>npm run demo:data</p>
-            <p className="mt-1.5 text-slate-400"># verify the engine against the independent answer key</p>
+            <p className="mt-1.5 text-slate-600"># verify the engine against the independent answer key</p>
             <p>npm run verify:demo</p>
-            <p className="mt-1.5 text-slate-400"># full verification</p>
+            <p className="mt-1.5 text-slate-600"># full verification</p>
             <p>npm run typecheck &amp;&amp; npm test &amp;&amp; npm run build</p>
           </div>
           <div className="space-y-2">

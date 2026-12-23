@@ -182,7 +182,7 @@ export function Topbar({ aiConfigured }: { aiConfigured: boolean }) {
             <span className="h-1.5 w-1.5 rounded-full bg-warn-600" />
             Demonstration dataset · synthetic data
           </span>
-          <span className="text-warn-700/70">Every isolate is fictional — research support only, not a diagnostic device.</span>
+          <span className="text-warn-700">Every isolate is fictional — research support only, not a diagnostic device.</span>
         </p>
       </div>
     </header>

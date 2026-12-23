@@ -60,14 +60,15 @@ export function DemoTour({ data }: { data: DemoTourData }) {
           <span className="text-[10.5px] text-slate-300">
             {current.eyebrow} · about 5 minutes total
           </span>
-          <span className="ml-auto font-mono text-[9.5px] text-slate-400">research support only · no clinical use</span>
+          <span className="ml-auto font-mono text-[9.5px] text-slate-300">research support only · no clinical use</span>
         </div>
-        <div className="mt-3 flex items-center gap-1.5" role="progressbar" aria-valuemin={1} aria-valuemax={STEPS.length} aria-valuenow={step + 1} aria-label="Demonstration progress">
+        <div className="mt-3 flex items-center gap-1.5" role="group" aria-label={`Demonstration steps, now on ${step + 1} of ${STEPS.length}`}>
           {STEPS.map((item, index) => (
             <button
               key={item.id}
               type="button"
               onClick={() => setStep(index)}
+              aria-current={index === step ? "step" : undefined}
               aria-label={`Go to step ${index + 1}: ${item.title}`}
               className={cn(
                 "h-1.5 flex-1 rounded-full transition-colors",
@@ -245,9 +246,9 @@ export function DemoTour({ data }: { data: DemoTourData }) {
                 <span className="font-mono tabular-nums text-ink">{formatNumber(data.counts.indeterminatePairs)}</span>
               </div>
               <div className="mt-2 rounded-lg bg-navy-950 px-3 py-2.5 text-white">
-                <p className="text-[9.5px] uppercase tracking-[0.12em] text-slate-400">Agreement</p>
+                <p className="text-[9.5px] uppercase tracking-[0.12em] text-slate-600">Agreement</p>
                 <p className="mt-0.5 font-mono text-xl tabular-nums">{data.agreement.pct}</p>
-                <p className="text-[10px] text-slate-400">{data.agreement.numerator}/{data.agreement.denominator} · {data.agreement.ci}</p>
+                <p className="text-[10px] text-slate-600">{data.agreement.numerator}/{data.agreement.denominator} · {data.agreement.ci}</p>
               </div>
             </div>
           ) : null}

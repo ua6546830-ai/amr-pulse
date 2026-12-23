@@ -406,7 +406,7 @@ export function AiAssistant({
                           <div className="min-w-0">
                             <p className="truncate font-mono text-[10px] font-medium text-ink">{tool.name}</p>
                             <p className="text-[10px] leading-snug text-muted">{tool.summary}</p>
-                            <p className="mt-0.5 text-[9.5px] text-slate-400">
+                            <p className="mt-0.5 text-[9.5px] text-slate-600">
                               {tool.source} · {tool.durationMs} ms
                             </p>
                           </div>

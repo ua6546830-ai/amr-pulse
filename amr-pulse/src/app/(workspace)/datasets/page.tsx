@@ -97,7 +97,7 @@ export default async function DatasetsPage() {
                 { name: "data-dictionary.md", role: "Field definitions", rows: null },
               ].map((file) => (
                 <div key={file.name} className="flex items-center gap-3 px-3 py-2">
-                  <FileSpreadsheet className="h-3.5 w-3.5 shrink-0 text-slate-400" />
+                  <FileSpreadsheet className="h-3.5 w-3.5 shrink-0 text-slate-600" />
                   <div className="min-w-0 flex-1">
                     <p className="truncate font-mono text-[11.5px] text-ink">{file.name}</p>
                     <p className="text-[10.5px] text-muted">{file.role}</p>
@@ -153,7 +153,7 @@ export default async function DatasetsPage() {
       </section>
 
       <div className="rounded-xl border border-dashed border-line-strong bg-white p-5 text-center">
-        <Database className="mx-auto h-5 w-5 text-slate-400" />
+        <Database className="mx-auto h-5 w-5 text-slate-600" />
         <p className="mt-2 text-[13px] font-medium text-ink">Import your own research dataset</p>
         <p className="mx-auto mt-1 max-w-xl text-[11.5px] leading-relaxed text-muted">
           Supports NCBI Isolates, NCBI AST Browser and AMRFinderPlus exports. Records are linked by exact isolate or

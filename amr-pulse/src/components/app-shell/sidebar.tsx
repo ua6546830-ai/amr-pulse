@@ -128,7 +128,7 @@ export function Sidebar({ aiConfigured }: { aiConfigured: boolean }) {
                   aria-current={active ? "page" : undefined}
                   className={cn(
                     "group flex items-center gap-3 rounded-xl px-3 py-2 text-[12.5px] transition-colors",
-                    active ? "bg-canvas font-medium text-ink" : "text-slate-500 hover:bg-navy-900/[0.04] hover:text-ink"
+                    active ? "bg-canvas font-medium text-ink" : "text-slate-600 hover:bg-navy-900/[0.04] hover:text-ink"
                   )}
                 >
                   <Icon className={cn("h-4 w-4", active ? "text-brand-600" : "text-faint group-hover:text-navy-700")} />
@@ -144,7 +144,7 @@ export function Sidebar({ aiConfigured }: { aiConfigured: boolean }) {
               aria-current={isActive("/settings") ? "page" : undefined}
               className={cn(
                 "group flex items-center gap-3 rounded-xl px-3 py-2 text-[12.5px] transition-colors",
-                isActive("/settings") ? "bg-canvas font-medium text-ink" : "text-slate-500 hover:bg-navy-900/[0.04] hover:text-ink"
+                isActive("/settings") ? "bg-canvas font-medium text-ink" : "text-slate-600 hover:bg-navy-900/[0.04] hover:text-ink"
               )}
             >
               <Settings className={cn("h-4 w-4", isActive("/settings") ? "text-brand-600" : "text-faint group-hover:text-navy-700")} />
